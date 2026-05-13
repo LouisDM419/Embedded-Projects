@@ -1,0 +1,8 @@
+# Arduino / C++ project gitignore
+build/
+*.o
+*.elf
+*.hex
+*.map
+*.d
+.ino.globals.h
